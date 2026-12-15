@@ -1,6 +1,6 @@
 {
   "source_url": "https://tricel.lexsoft.cl/tce/estadoDiario",
-  "fetched_at": "2026-12-12T06:55:38.899852+00:00",
+  "fetched_at": "2026-12-15T10:58:38.430030+00:00",
   "entries": [
     {
       "Fecha": "31-08-2026",
@@ -12082,6 +12082,130 @@
           "Materia": "Reclamación interpuesta por don Ignacio Enrique Alarcón Benavides contra la resolución del Tribunal Supremo del partido político Partido Demócratas Chile, de fecha veinticinco de septiembre de 2025, que rechazó el reclamo en relación a la designación de candidaturas a Diputados y Senadores, con ocasión de las elecciones parlamentarias.",
           "Estado": "Con sentencia",
           "Solicitud_IA": "16-09-2026"
+        }
+      ]
+    },
+    {
+      "Fecha": "14-12-2026",
+      "Numero_Causas": "3",
+      "Numero_Tramites": "3",
+      "Causas": [
+        {
+          "ROL": "1468-2025",
+          "Caratula": "MERCADO/Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/1468-2025_14-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1468-2025_14-12-2026_0.pdf",
+              "referencia": "Sentencia",
+              "fecha_tramite": "14-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1468-2025_19-01-2026_4.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1468-2025_19-01-2026_4.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "19-01-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1468-2025_05-09-2025_6.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1468-2025_05-09-2025_6.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "05-09-2025"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "Y CITAS LEGALES",
+          "Materia": "",
+          "Estado": "Con sentencia",
+          "Solicitud_IA": "15-12-2026"
+        },
+        {
+          "ROL": "1710-2025",
+          "Caratula": "Martinez/Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/1710-2025_14-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1710-2025_14-12-2026_0.pdf",
+              "referencia": "Sentencia",
+              "fecha_tramite": "14-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1710-2025_04-03-2026_3.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1710-2025_04-03-2026_3.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "04-03-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1710-2025_19-01-2026_5.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1710-2025_19-01-2026_5.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "19-01-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1710-2025_30-09-2025_7.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1710-2025_30-09-2025_7.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "30-09-2025"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1710-2025_16-09-2025_12.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1710-2025_16-09-2025_12.pdf",
+              "referencia": "Previo a resolver",
+              "fecha_tramite": "16-09-2025"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "Y CITAS LEGALES",
+          "Materia": "",
+          "Estado": "Con sentencia",
+          "Solicitud_IA": "15-12-2026"
+        },
+        {
+          "ROL": "1825-2025",
+          "Caratula": "FLORES/Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/1825-2025_14-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1825-2025_14-12-2026_0.pdf",
+              "referencia": "Sentencia",
+              "fecha_tramite": "14-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1825-2025_25-06-2026_3.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1825-2025_25-06-2026_3.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "25-06-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1825-2025_04-06-2026_5.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1825-2025_04-06-2026_5.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "04-06-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1825-2025_09-10-2025_7.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1825-2025_09-10-2025_7.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "09-10-2025"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1825-2025_16-09-2025_13.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1825-2025_16-09-2025_13.pdf",
+              "referencia": "Previo a resolver",
+              "fecha_tramite": "16-09-2025"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "ACOGE PARCIAL",
+          "Materia": "",
+          "Estado": "Con sentencia",
+          "Solicitud_IA": "15-12-2026"
         }
       ]
     },
