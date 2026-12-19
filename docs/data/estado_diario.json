@@ -1,6 +1,6 @@
 {
   "source_url": "https://tricel.lexsoft.cl/tce/estadoDiario",
-  "fetched_at": "2026-12-18T18:24:21.002995+00:00",
+  "fetched_at": "2026-12-19T18:02:15.330178+00:00",
   "entries": [
     {
       "Fecha": "31-08-2026",
@@ -8913,6 +8913,830 @@
       ]
     },
     {
+      "Fecha": "18-12-2026",
+      "Numero_Causas": "25",
+      "Numero_Tramites": "25",
+      "Causas": [
+        {
+          "ROL": "1467-2025",
+          "Caratula": "BRUNETH/Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/1467-2025_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1467-2025_18-12-2026_0.pdf",
+              "referencia": "Sentencia",
+              "fecha_tramite": "18-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1467-2025_04-03-2026_3.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1467-2025_04-03-2026_3.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "04-03-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1467-2025_15-01-2026_5.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1467-2025_15-01-2026_5.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "15-01-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1467-2025_05-09-2025_7.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1467-2025_05-09-2025_7.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "05-09-2025"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "Y CITAS LEGALES",
+          "Materia": "",
+          "Estado": "Con sentencia",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "1609-2025",
+          "Caratula": "Cáceres Monsálvez/Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/1609-2025_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1609-2025_18-12-2026_0.pdf",
+              "referencia": "Sentencia",
+              "fecha_tramite": "18-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1609-2025_09-02-2026_3.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1609-2025_09-02-2026_3.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "09-02-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1609-2025_15-01-2026_5.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1609-2025_15-01-2026_5.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "15-01-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1609-2025_16-09-2025_7.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1609-2025_16-09-2025_7.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "16-09-2025"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "Y CITAS LEGALES",
+          "Materia": "",
+          "Estado": "Con sentencia",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "1686-2025",
+          "Caratula": "Sobarzo/Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/1686-2025_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1686-2025_18-12-2026_0.pdf",
+              "referencia": "Sentencia",
+              "fecha_tramite": "18-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1686-2025_25-06-2026_3.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1686-2025_25-06-2026_3.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "25-06-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1686-2025_04-06-2026_5.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1686-2025_04-06-2026_5.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "04-06-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1686-2025_30-09-2025_7.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1686-2025_30-09-2025_7.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "30-09-2025"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1686-2025_16-09-2025_12.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1686-2025_16-09-2025_12.pdf",
+              "referencia": "Previo a resolver",
+              "fecha_tramite": "16-09-2025"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "Y LO DISPUESTO EN LOS ARTÍCULOS 49 Y 51 DE LA LEY N°19",
+          "Materia": "",
+          "Estado": "Con sentencia",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "1700-2025",
+          "Caratula": "NEUMANN/Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/1700-2025_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1700-2025_18-12-2026_0.pdf",
+              "referencia": "Sentencia",
+              "fecha_tramite": "18-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1700-2025_17-06-2026_3.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1700-2025_17-06-2026_3.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "17-06-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1700-2025_04-06-2026_5.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1700-2025_04-06-2026_5.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "04-06-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1700-2025_30-09-2025_7.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1700-2025_30-09-2025_7.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "30-09-2025"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1700-2025_16-09-2025_12.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1700-2025_16-09-2025_12.pdf",
+              "referencia": "Previo a resolver",
+              "fecha_tramite": "16-09-2025"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "ACOGE PARCIAL",
+          "Materia": "",
+          "Estado": "Con sentencia",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "1701-2025",
+          "Caratula": "FIGUEROA/Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/1701-2025_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1701-2025_18-12-2026_0.pdf",
+              "referencia": "Sentencia",
+              "fecha_tramite": "18-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1701-2025_04-03-2026_3.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1701-2025_04-03-2026_3.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "04-03-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1701-2025_15-01-2026_5.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1701-2025_15-01-2026_5.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "15-01-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1701-2025_30-09-2025_7.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1701-2025_30-09-2025_7.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "30-09-2025"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1701-2025_16-09-2025_12.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1701-2025_16-09-2025_12.pdf",
+              "referencia": "Previo a resolver",
+              "fecha_tramite": "16-09-2025"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "Y CITAS LEGALES",
+          "Materia": "",
+          "Estado": "Con sentencia",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "1708-2025",
+          "Caratula": "BABAICH/Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/1708-2025_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1708-2025_18-12-2026_0.pdf",
+              "referencia": "Sentencia",
+              "fecha_tramite": "18-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1708-2025_16-09-2025_3.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1708-2025_16-09-2025_3.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "16-09-2025"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "Y CITAS LEGALES",
+          "Materia": "",
+          "Estado": "Con sentencia",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "1712-2025",
+          "Caratula": "Vilches/Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/1712-2025_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1712-2025_18-12-2026_0.pdf",
+              "referencia": "Sentencia",
+              "fecha_tramite": "18-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1712-2025_25-06-2026_3.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1712-2025_25-06-2026_3.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "25-06-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1712-2025_04-06-2026_5.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1712-2025_04-06-2026_5.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "04-06-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1712-2025_30-09-2025_7.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1712-2025_30-09-2025_7.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "30-09-2025"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1712-2025_16-09-2025_12.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1712-2025_16-09-2025_12.pdf",
+              "referencia": "Previo a resolver",
+              "fecha_tramite": "16-09-2025"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "Y CITAS LEGALES",
+          "Materia": "",
+          "Estado": "Con sentencia",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "1713-2025",
+          "Caratula": "CARDOEN/Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/1713-2025_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1713-2025_18-12-2026_0.pdf",
+              "referencia": "Sentencia",
+              "fecha_tramite": "18-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1713-2025_17-06-2026_3.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1713-2025_17-06-2026_3.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "17-06-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1713-2025_04-06-2026_5.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1713-2025_04-06-2026_5.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "04-06-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1713-2025_30-09-2025_7.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1713-2025_30-09-2025_7.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "30-09-2025"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1713-2025_16-09-2025_12.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1713-2025_16-09-2025_12.pdf",
+              "referencia": "Previo a resolver",
+              "fecha_tramite": "16-09-2025"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "RECHAZA",
+          "Materia": "",
+          "Estado": "Con sentencia",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "1852-2025",
+          "Caratula": "Díaz Ibarra /Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/1852-2025_22-09-2026_1.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1852-2025_22-09-2026_1.pdf",
+              "referencia": "Sentencia",
+              "fecha_tramite": "22-09-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1852-2025_05-05-2026_4.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1852-2025_05-05-2026_4.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "05-05-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1852-2025_19-12-2025_5.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1852-2025_19-12-2025_5.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "19-12-2025"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1852-2025_16-09-2025_7.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1852-2025_16-09-2025_7.pdf",
+              "referencia": "Autos en relación",
+              "fecha_tramite": "16-09-2025"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "Con sentencia",
+          "Solicitud_IA": "23-09-2026"
+        },
+        {
+          "ROL": "1873-2025",
+          "Caratula": "Díaz Ibarra /Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/1873-2025_03-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1873-2025_03-12-2026_0.pdf",
+              "referencia": "Trámite",
+              "fecha_tramite": "03-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1873-2025_24-02-2026_3.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1873-2025_24-02-2026_3.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "24-02-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1873-2025_02-01-2026_4.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1873-2025_02-01-2026_4.pdf",
+              "referencia": "Téngase presente en lo que corresponda",
+              "fecha_tramite": "02-01-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1873-2025_13-10-2025_6.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1873-2025_13-10-2025_6.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "13-10-2025"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1873-2025_08-10-2025_8.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1873-2025_08-10-2025_8.pdf",
+              "referencia": "Dese cuenta de su admisibilidad",
+              "fecha_tramite": "08-10-2025"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/1873-2025_16-09-2025_14.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/1873-2025_16-09-2025_14.pdf",
+              "referencia": "Previo a resolver",
+              "fecha_tramite": "16-09-2025"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "04-12-2026"
+        },
+        {
+          "ROL": "2216-2025",
+          "Caratula": "Silva Sepúlveda/Cancino Albornoz",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/2216-2025_03-11-2026_1.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/2216-2025_03-11-2026_1.pdf",
+              "referencia": "Diligencia previa",
+              "fecha_tramite": "03-11-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/2216-2025_19-12-2025_3.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/2216-2025_19-12-2025_3.pdf",
+              "referencia": "Autos en relación",
+              "fecha_tramite": "19-12-2025"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "04-11-2026"
+        },
+        {
+          "ROL": "2230-2025",
+          "Caratula": "",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/2230-2025_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/2230-2025_18-12-2026_0.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "18-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/2230-2025_19-03-2026_2.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/2230-2025_19-03-2026_2.pdf",
+              "referencia": "Acumulación Rol 145-2026",
+              "fecha_tramite": "19-03-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/2230-2025_17-02-2026_4.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/2230-2025_17-02-2026_4.pdf",
+              "referencia": "Sentencia",
+              "fecha_tramite": "17-02-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/2230-2025_12-02-2026_6.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/2230-2025_12-02-2026_6.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "12-02-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/2230-2025_27-01-2026_9.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/2230-2025_27-01-2026_9.pdf",
+              "referencia": "Por interpuesto recurso de hecho",
+              "fecha_tramite": "27-01-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/2230-2025_23-01-2026_11.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/2230-2025_23-01-2026_11.pdf",
+              "referencia": "Dese cuenta de su admisibilidad",
+              "fecha_tramite": "23-01-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/2230-2025_16-01-2026_13.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/2230-2025_16-01-2026_13.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "16-01-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/2230-2025_02-01-2026_17.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/2230-2025_02-01-2026_17.pdf",
+              "referencia": "Previo a resolver",
+              "fecha_tramite": "02-01-2026"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "Con sentencia",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "23-2026",
+          "Caratula": "Gómez Miranda/Caicheo Caileo",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/23-2026_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/23-2026_18-12-2026_0.pdf",
+              "referencia": "Como se pide, suspendase",
+              "fecha_tramite": "18-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/23-2026_09-04-2026_2.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/23-2026_09-04-2026_2.pdf",
+              "referencia": "Trámite",
+              "fecha_tramite": "09-04-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/23-2026_10-02-2026_4.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/23-2026_10-02-2026_4.pdf",
+              "referencia": "Autos en relación",
+              "fecha_tramite": "10-02-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/23-2026_29-01-2026_5.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/23-2026_29-01-2026_5.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "29-01-2026"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "144-2026",
+          "Caratula": "Ponce Pérez /Hurtado Chaparro",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/144-2026_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/144-2026_18-12-2026_0.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "18-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/144-2026_19-03-2026_2.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/144-2026_19-03-2026_2.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "19-03-2026"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "233-2026",
+          "Caratula": "Martinez /Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/233-2026_09-09-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/233-2026_09-09-2026_0.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "09-09-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/233-2026_11-08-2026_2.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/233-2026_11-08-2026_2.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "11-08-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/233-2026_15-07-2026_4.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/233-2026_15-07-2026_4.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "15-07-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/233-2026_28-05-2026_6.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/233-2026_28-05-2026_6.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "28-05-2026"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "10-09-2026"
+        },
+        {
+          "ROL": "334-2026",
+          "Caratula": "RAMIREZ/Servicio Electoral",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/334-2026_02-09-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/334-2026_02-09-2026_0.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "02-09-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/334-2026_23-06-2026_2.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/334-2026_23-06-2026_2.pdf",
+              "referencia": "Trámite",
+              "fecha_tramite": "23-06-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/334-2026_17-06-2026_4.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/334-2026_17-06-2026_4.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "17-06-2026"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "04-09-2026"
+        },
+        {
+          "ROL": "490-2026",
+          "Caratula": "Universidad de Santiago de Chile/Jerardino Weisenborn",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/490-2026_06-10-2026_1.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/490-2026_06-10-2026_1.pdf",
+              "referencia": "Trámite",
+              "fecha_tramite": "06-10-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/490-2026_11-08-2026_2.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/490-2026_11-08-2026_2.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "11-08-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/490-2026_30-07-2026_4.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/490-2026_30-07-2026_4.pdf",
+              "referencia": "Téngase presente",
+              "fecha_tramite": "30-07-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/490-2026_24-07-2026_6.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/490-2026_24-07-2026_6.pdf",
+              "referencia": "Trámite",
+              "fecha_tramite": "24-07-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/490-2026_23-07-2026_7.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/490-2026_23-07-2026_7.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "23-07-2026"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "08-10-2026"
+        },
+        {
+          "ROL": "507-2026",
+          "Caratula": "Confederación Nacional de Funcionarios de la Salud Municipalizada. CONFUSAM/",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/507-2026_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/507-2026_18-12-2026_0.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "18-12-2026"
+            },
+            {
+              "archivo_relativo": "data/resoluciones/507-2026_07-08-2026_2.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/507-2026_07-08-2026_2.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "07-08-2026"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "545-2026",
+          "Caratula": "Jerardino Weisenborn/",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/545-2026_02-09-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/545-2026_02-09-2026_0.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "02-09-2026"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "04-09-2026"
+        },
+        {
+          "ROL": "605-2026",
+          "Caratula": "Morales Márquez /Ríos Lecaros",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/605-2026_05-11-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/605-2026_05-11-2026_0.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "05-11-2026"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "05-11-2026"
+        },
+        {
+          "ROL": "639-2026",
+          "Caratula": "HERNANDEZ QUINTUL/Yañez Leiva",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/639-2026_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/639-2026_18-12-2026_0.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "18-12-2026"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "640-2026",
+          "Caratula": "SINDICATO DE EMPRESA KONECTA CHILE S. A./MERA COLIQUEO",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/640-2026_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/640-2026_18-12-2026_0.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "18-12-2026"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "644-2026",
+          "Caratula": "Reyes Díaz /Correa Rojas",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/644-2026_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/644-2026_18-12-2026_0.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "18-12-2026"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "645-2026",
+          "Caratula": "Cortez Pallauta/BIANCHI",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/645-2026_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/645-2026_18-12-2026_0.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "18-12-2026"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "19-12-2026"
+        },
+        {
+          "ROL": "658-2026",
+          "Caratula": "Godoy Godoy/",
+          "Numero_Tramites": "1",
+          "Resoluciones": [
+            {
+              "archivo_relativo": "data/resoluciones/658-2026_18-12-2026_0.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/658-2026_18-12-2026_0.pdf",
+              "referencia": "Dese cuenta",
+              "fecha_tramite": "18-12-2026"
+            }
+          ],
+          "Revisado": true,
+          "Eleccion": "",
+          "Pronunciamiento": "",
+          "Materia": "",
+          "Estado": "En trámite",
+          "Solicitud_IA": "19-12-2026"
+        }
+      ]
+    },
+    {
       "Fecha": "18-08-2026",
       "Numero_Causas": "16",
       "Numero_Tramites": "16",
@@ -11815,7 +12639,7 @@
           "Pronunciamiento": "Y CITAS LEGALES",
           "Materia": "",
           "Estado": "Con sentencia",
-          "Solicitud_IA": "18-12-2026"
+          "Solicitud_IA": "19-12-2026"
         },
         {
           "ROL": "276-2026",
@@ -11920,7 +12744,7 @@
           "Pronunciamiento": "Y CITAS LEGALES",
           "Materia": "",
           "Estado": "Con sentencia",
-          "Solicitud_IA": "18-12-2026"
+          "Solicitud_IA": "19-12-2026"
         },
         {
           "ROL": "280-2026",
@@ -12050,7 +12874,7 @@
           "Pronunciamiento": "Y CITAS LEGALES",
           "Materia": "",
           "Estado": "Con sentencia",
-          "Solicitud_IA": "18-12-2026"
+          "Solicitud_IA": "19-12-2026"
         },
         {
           "ROL": "303-2026",
