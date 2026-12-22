@@ -1,6 +1,6 @@
 {
   "source_url": "https://tricel.lexsoft.cl/tce/estadoDiario",
-  "fetched_at": "2026-12-21T21:53:26.635047+00:00",
+  "fetched_at": "2026-12-22T20:14:32.132411+00:00",
   "entries": [
     {
       "Fecha": "31-08-2026",
@@ -9599,7 +9599,7 @@
           "Pronunciamiento": "",
           "Materia": "",
           "Estado": "En trámite",
-          "Solicitud_IA": "21-12-2026"
+          "Solicitud_IA": "22-12-2026"
         },
         {
           "ROL": "545-2026",
@@ -12604,32 +12604,32 @@
           "Numero_Tramites": "1",
           "Resoluciones": [
             {
-              "archivo_relativo": "data/resoluciones/264-2026_15-12-2026_0.pdf",
-              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/264-2026_15-12-2026_0.pdf",
+              "archivo_relativo": "data/resoluciones/264-2026_15-12-2026_1.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/264-2026_15-12-2026_1.pdf",
               "referencia": "Sentencia",
               "fecha_tramite": "15-12-2026"
             },
             {
-              "archivo_relativo": "data/resoluciones/264-2026_11-08-2026_2.pdf",
-              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/264-2026_11-08-2026_2.pdf",
+              "archivo_relativo": "data/resoluciones/264-2026_11-08-2026_3.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/264-2026_11-08-2026_3.pdf",
               "referencia": "Téngase presente",
               "fecha_tramite": "11-08-2026"
             },
             {
-              "archivo_relativo": "data/resoluciones/264-2026_25-06-2026_4.pdf",
-              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/264-2026_25-06-2026_4.pdf",
+              "archivo_relativo": "data/resoluciones/264-2026_25-06-2026_5.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/264-2026_25-06-2026_5.pdf",
               "referencia": "Téngase presente",
               "fecha_tramite": "25-06-2026"
             },
             {
-              "archivo_relativo": "data/resoluciones/264-2026_16-06-2026_6.pdf",
-              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/264-2026_16-06-2026_6.pdf",
+              "archivo_relativo": "data/resoluciones/264-2026_16-06-2026_7.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/264-2026_16-06-2026_7.pdf",
               "referencia": "Dese cuenta",
               "fecha_tramite": "16-06-2026"
             },
             {
-              "archivo_relativo": "data/resoluciones/264-2026_11-06-2026_7.pdf",
-              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/264-2026_11-06-2026_7.pdf",
+              "archivo_relativo": "data/resoluciones/264-2026_11-06-2026_8.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/264-2026_11-06-2026_8.pdf",
               "referencia": "Dese cuenta",
               "fecha_tramite": "11-06-2026"
             }
@@ -12639,7 +12639,7 @@
           "Pronunciamiento": "Y CITAS LEGALES",
           "Materia": "",
           "Estado": "Con sentencia",
-          "Solicitud_IA": "21-12-2026"
+          "Solicitud_IA": "22-12-2026"
         },
         {
           "ROL": "276-2026",
@@ -12744,7 +12744,7 @@
           "Pronunciamiento": "Y CITAS LEGALES",
           "Materia": "",
           "Estado": "Con sentencia",
-          "Solicitud_IA": "21-12-2026"
+          "Solicitud_IA": "22-12-2026"
         },
         {
           "ROL": "280-2026",
@@ -12845,26 +12845,26 @@
           "Numero_Tramites": "1",
           "Resoluciones": [
             {
-              "archivo_relativo": "data/resoluciones/301-2026_15-12-2026_0.pdf",
-              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/301-2026_15-12-2026_0.pdf",
+              "archivo_relativo": "data/resoluciones/301-2026_15-12-2026_1.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/301-2026_15-12-2026_1.pdf",
               "referencia": "Sentencia",
               "fecha_tramite": "15-12-2026"
             },
             {
-              "archivo_relativo": "data/resoluciones/301-2026_07-08-2026_2.pdf",
-              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/301-2026_07-08-2026_2.pdf",
+              "archivo_relativo": "data/resoluciones/301-2026_07-08-2026_3.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/301-2026_07-08-2026_3.pdf",
               "referencia": "Téngase presente",
               "fecha_tramite": "07-08-2026"
             },
             {
-              "archivo_relativo": "data/resoluciones/301-2026_25-06-2026_4.pdf",
-              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/301-2026_25-06-2026_4.pdf",
+              "archivo_relativo": "data/resoluciones/301-2026_25-06-2026_5.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/301-2026_25-06-2026_5.pdf",
               "referencia": "Téngase presente",
               "fecha_tramite": "25-06-2026"
             },
             {
-              "archivo_relativo": "data/resoluciones/301-2026_11-06-2026_6.pdf",
-              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/301-2026_11-06-2026_6.pdf",
+              "archivo_relativo": "data/resoluciones/301-2026_11-06-2026_7.pdf",
+              "url_publica": "https://jorgelaciarts.github.io/Tricel/data/resoluciones/301-2026_11-06-2026_7.pdf",
               "referencia": "Dese cuenta",
               "fecha_tramite": "11-06-2026"
             }
@@ -12874,7 +12874,7 @@
           "Pronunciamiento": "Y CITAS LEGALES",
           "Materia": "",
           "Estado": "Con sentencia",
-          "Solicitud_IA": "21-12-2026"
+          "Solicitud_IA": "22-12-2026"
         },
         {
           "ROL": "303-2026",
